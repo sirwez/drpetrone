@@ -1,0 +1,14 @@
+{
+  "name": "doutor-petrone-redesign",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Site institucional estático para consulta médica online.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/serve.mjs",
+    "preview": "node scripts/serve.mjs --preview",
+    "test": "node scripts/check.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
